@@ -1,0 +1,41 @@
+<div style="font-family: sans-serif; padding: 20px; max-width: 500px; margin: auto;">
+  <h1 style="color: #333;">📜 AI Freelance Contract Generator</h1>
+  <p style="color: #666;">Fill out the details to generate a professional contract.</p>
+
+  <form id="contractForm" style="display: flex; flex-direction: column; gap: 15px;">
+    <div>
+      <label style="display: block; font-weight: bold; margin-bottom: 5px;">Your Name / Company</label>
+      <input type="text" id="freelancerName" placeholder="e.g. John Doe" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required />
+    </div>
+
+    <div>
+      <label style="display: block; font-weight: bold; margin-bottom: 5px;">Client Name / Company</label>
+      <input type="text" id="clientName" placeholder="e.g. Acme Corp" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required />
+    </div>
+
+    <div>
+      <label style="display: block; font-weight: bold; margin-bottom: 5px;">Project Description & Scope</label>
+      <textarea id="projectScope" placeholder="e.g. Designing a 5-page e-commerce website..." rows="4" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required></textarea>
+    </div>
+
+    <div>
+      <label style="display: block; font-weight: bold; margin-bottom: 5px;">Payment Amount & Terms</label>
+      <input type="text" id="paymentTerms" placeholder="e.g. $5,000 total, 50% upfront, 50% on completion" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required />
+    </div>
+
+    <div>
+      <label style="display: block; font-weight: bold; margin-bottom: 5px;">Project Deadline</label>
+      <input type="date" id="deadline" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;" required />
+    </div>
+
+    <button type="submit" style="background: #0070f3; color: white; border: none; padding: 12px; font-size: 16px; border-radius: 5px; cursor: pointer; font-weight: bold;">
+      ⚡ Generate Paid Contract ($5)
+    </button>
+  </form>
+
+  <!-- This is where the contract will appear after payment/generation -->
+  <div id="contractResult" style="margin-top: 30px; display: none;">
+    <h2>Your Generated Contract</h2>
+    <div id="contractText" style="background: #f4f4f4; padding: 15px; border-radius: 5px; white-space: pre-wrap; border: 1px solid #ddd;"></div>
+  </div>
+</div>
